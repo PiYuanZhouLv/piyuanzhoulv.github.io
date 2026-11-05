@@ -23,7 +23,7 @@
 <meta property="og:image" content="https://piyuanzhoulv.github.io/image-5.png">
 <meta property="og:image" content="https://piyuanzhoulv.github.io/enc.png">
 <meta property="article:published_time" content="2026-10-13T20:18:54.000Z">
-<meta property="article:modified_time" content="2026-10-14T17:18:06.521Z">
+<meta property="article:modified_time" content="2026-11-05T10:10:16.657Z">
 <meta property="article:author" content="圆周率">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://piyuanzhoulv.github.io/image%20(9).png">
@@ -668,6 +668,7 @@
 <p>这样一来，这个算法就还算稳固了，至少两位AI大人均未发现非预期（还得是全栈来设计这些需要跨方向交叉分析的地方）</p>
 <p>不过为了方便爆破，自定义的TOTP并未完全按照RFC标准，而是允许重复使用（按照标准，一个TOTP码应当只能使用一次，需要使用cache或其他服务记录已经使用过的TOTP避免重放）</p>
 <p>没想到的是，z3对于这个TOTP secret的求解如此之快，估计内部也进行了差分约简吧，但是从运行速度上，肯定还是要比我们的手推解法慢的，至于为什么会有多解符合，详见出题人WP对其的分析</p>
+<p>【2026&#x2F;11&#x2F;5更新】其实WP里是有非预期方向的，但是没有成功，我当时就简单的以为不存在攻击点，后面还是简单去学了一下填充预言机攻击，才发现还有这种攻击姿势，已在每咕一题的附件中将RSA密钥对更换，这样leak的密文就没有用了（本来想修复代码逻辑的来着，但是怎么修D老师都说可以构造啊吧啊吧啊吧，总之都堵不完全，干脆把密文废了）；其实在D老师写代码的时候就感觉有点怪了，sentinel变量究竟是干什么的……想来想去感觉是一个fallback，毕竟密码学连hash比较都要用专门的compare函数保证不能侧信道，就没有继续深究了，本来说不定可以预先就封堵一部分（但是为了方便选手调试，我不能接受屏蔽所有的报错，似乎以这个前提就总能“巧妙”构造payload呢……）</p>
 <hr/>
 
 <p>接下来是一些碎碎念：</p>
