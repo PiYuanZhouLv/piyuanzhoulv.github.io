@@ -31,8 +31,11 @@
 <meta property="og:image" content="https://piyuanzhoulv.github.io/image-12.png">
 <meta property="og:image" content="https://piyuanzhoulv.github.io/8e96a354a2f049a6a79eaa83344a1adf.png">
 <meta property="article:published_time" content="2026-10-13T19:25:03.000Z">
-<meta property="article:modified_time" content="2026-10-13T20:42:22.410Z">
+<meta property="article:modified_time" content="2026-12-09T04:51:40.666Z">
 <meta property="article:author" content="圆周率">
+<meta property="article:tag" content="WP">
+<meta property="article:tag" content="TSCTF-J">
+<meta property="article:tag" content="TSCTF-J2026">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://piyuanzhoulv.github.io/image-1.png">
     
@@ -137,7 +140,9 @@
       transition: none !important;
     }
   </style>
-<meta name="generator" content="Hexo 7.3.0"></head>
+<meta name="generator" content="Hexo 7.3.0"><link rel="alternate" href="/atom.xml" title="圆周率的废纸堆" type="application/atom+xml">
+<link rel="alternate" href="/rss2.xml" title="圆周率的废纸堆" type="application/rss+xml">
+</head>
 
 <body class="max-width mx-auto px3 ltr" style="transition: 0.3s;">
     <a id="extra-logo" class="hide-on-phone" href="/" style="position: fixed; left: 0; top: 0; z-index: 999; margin: 10px; display: flex; align-items: center; text-decoration: none; color: inherit; background: inherit; border: 1px solid; border-radius: 10px; padding-left: 10px; transition: opacity 0.3s;"><img src="/images/logo.png" style="width: 50px; height: 50px; border-radius: 5px;"><h1 class="p-name" style="display: inline; margin: 10px;">圆周率的废纸堆</h1></a>
@@ -433,6 +438,11 @@
       
 
       
+    <div class="article-tag">
+        <i class="fa-solid fa-tag"></i>
+        <a class="p-category" href="/tags/TSCTF-J/" rel="tag">TSCTF-J</a>, <a class="p-category" href="/tags/TSCTF-J2026/" rel="tag">TSCTF-J2026</a>, <a class="p-category" href="/tags/WP/" rel="tag">WP</a>
+    </div>
+
 
     </div>
   </header>
@@ -574,16 +584,7 @@
 
 <p>最后小结一下，这道题虽然涵盖了所有方向，但每个方向考的基本上都是基础（除了SSRF，大概吧），除掉就是因为mix up导致的一些需要交叉考虑的问题&#x2F;技能，即使把五大方向的选手凑在一起，也未必能很好合作</p>
 <p>本题作为我出题史上的第一个史，肯定是会在新生赛比完后上线<a href="https://piyuanzhoulv.github.io/problems/">每咕一题</a>的，敬请期待（？）</p>
-<script>
-  // 修复图炸的情况
-  (new Array(...document.getElementsByTagName('img'))).forEach(
-      img=>{
-          if(img.src.split('/')[3]!='images'&&!img.src.startsWith(location.href.split("#")[0])){
-              console.log(`"${decodeURI(img.src.split('/').slice(-1))}" 貌似炸了`)
-              img.src=img.src.split('/').slice(-1)
-          }
-  })
-</script>
+
   </div>
 </article>
 
@@ -734,5 +735,17 @@
 
 <!-- utterances Comments -->
 
+    
+      <script>
+        // 修复图炸的情况
+          (new Array(...document.getElementsByTagName('img'))).forEach(
+              img=>{
+                  if(img.src.split('/')[3]!='images'&&!img.src.startsWith(location.href.split("#")[0])){
+                      console.log(`"${decodeURI(img.src.split('/').slice(-1))}" 貌似炸了`)
+                      img.src=img.src.split('/').slice(-1)
+                  }
+          })
+      </script>
+    
 </body>
 </html>

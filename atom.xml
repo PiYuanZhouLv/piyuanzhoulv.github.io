@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>圆周率</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <icon>https://piyuanzhoulv.github.io/images/PiYuanZhouLv.png</icon>
+  <id>https://piyuanzhoulv.github.io/</id>
+  <link href="https://piyuanzhoulv.github.io/" rel="alternate"/>
+  <link href="https://piyuanzhoulv.github.io/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, 圆周率</rights>
+  <subtitle>啥都往里堆</subtitle>
+  <title>圆周率的废纸堆</title>
+  <updated>2026-12-09T04:38:41.674Z</updated>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="rssbot" scheme="https://piyuanzhoulv.github.io/tags/rssbot/"/>
+    <category term="水" scheme="https://piyuanzhoulv.github.io/tags/%E6%B0%B4/"/>
+    <id>https://piyuanzhoulv.github.io/2026/12/09/%E5%8D%9A%E5%AE%A2RSS%E5%80%92%E8%85%BE%E8%AE%B0%EF%BC%88%E6%B0%B4%EF%BC%89/</id>
+    <link href="https://piyuanzhoulv.github.io/2026/12/09/%E5%8D%9A%E5%AE%A2RSS%E5%80%92%E8%85%BE%E8%AE%B0%EF%BC%88%E6%B0%B4%EF%BC%89/"/>
+    <published>2026-12-09T02:22:58.000Z</published>
+    <summary type="text">队内rssbot上线了，于是圆周率严肃为自己的博客加入RSS功能，下面记录一下简单的 配置过程
+
+首先是生成rss，经过搜索，可以使用hexo-generator-feed模块，然后在配置中加入
+
+feed:
+  enable: true
+  type:
+    - atom
+ ...</summary>
+    <title>博客RSS倒腾记（水）</title>
+    <updated>2026-12-09T04:38:41.674Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="杂谈" scheme="https://piyuanzhoulv.github.io/tags/%E6%9D%82%E8%B0%88/"/>
+    <category term="水" scheme="https://piyuanzhoulv.github.io/tags/%E6%B0%B4/"/>
+    <id>https://piyuanzhoulv.github.io/2026/11/24/%E3%80%90%E6%9D%82%E8%B0%88%E3%80%91AI%E6%97%B6%E4%BB%A3%E4%B8%8B%EF%BC%8C%E5%AF%B9%E5%8E%9F%E5%88%9B%E7%9A%84%E2%80%9C%E4%BF%A1%E4%BB%BB%E2%80%9D%E5%8E%BB%E5%93%AA%E4%BA%86/</id>
+    <link href="https://piyuanzhoulv.github.io/2026/11/24/%E3%80%90%E6%9D%82%E8%B0%88%E3%80%91AI%E6%97%B6%E4%BB%A3%E4%B8%8B%EF%BC%8C%E5%AF%B9%E5%8E%9F%E5%88%9B%E7%9A%84%E2%80%9C%E4%BF%A1%E4%BB%BB%E2%80%9D%E5%8E%BB%E5%93%AA%E4%BA%86/"/>
+    <published>2026-11-24T05:44:21.000Z</published>
+    <summary type="text">AI时代下，对原创的“信任”去哪了
+　　—— 因8个全角空格，整篇手写的材料被判AI生成后有感
+
+　　几天前，为了争取某奖项，我在深夜填写了一份申报材料，为表诚意，我特意没有使用生成式人工智能直接书写全文，而是通过AI查询相关资料，然后纯手工完成了一千余字的材料。
+
+　　由于其他...</summary>
+    <title>【杂谈】AI时代下，对原创的“信任”去哪了</title>
+    <updated>2026-12-09T04:50:47.959Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="TSCTF-J" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J/"/>
+    <category term="TSCTF-J2026" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J2026/"/>
+    <id>https://piyuanzhoulv.github.io/2026/10/15/%E5%A4%A9%E7%92%8726%E6%8B%9B%E6%96%B0%E5%AE%A3%E8%AE%B2-Misc%E9%83%A8%E5%88%86/</id>
+    <link href="https://piyuanzhoulv.github.io/2026/10/15/%E5%A4%A9%E7%92%8726%E6%8B%9B%E6%96%B0%E5%AE%A3%E8%AE%B2-Misc%E9%83%A8%E5%88%86/"/>
+    <published>2026-10-15T11:04:16.000Z</published>
+    <summary type="text">这是我在26招新宣讲上使用的PPT及讲稿，从很久以前开始初步构思，然后就定了《重生之我要成为旮旯给木大蛇》这个讲题，两次宣讲的反响都特别大，看来是选对了
+
+点击此处下载宣讲PPT及例题
+
+其实还是有视频的，但是有点尬，还出了点小意外，还是算了，至于文字稿，PPT的备注里面有（怕一...</summary>
+    <title>天璇26招新宣讲 - Misc部分</title>
+    <updated>2026-12-09T04:38:25.595Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="WP" scheme="https://piyuanzhoulv.github.io/tags/WP/"/>
+    <category term="TSCTF-J" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J/"/>
+    <category term="TSCTF-J2026" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J2026/"/>
+    <id>https://piyuanzhoulv.github.io/2026/10/14/TSCTF-J2026-%E5%9C%86%E5%91%A8%E7%8E%87%E3%81%AE%E5%87%BA%E9%A2%98%E4%BA%BA%E5%8F%8D%E6%80%9D/</id>
+    <link href="https://piyuanzhoulv.github.io/2026/10/14/TSCTF-J2026-%E5%9C%86%E5%91%A8%E7%8E%87%E3%81%AE%E5%87%BA%E9%A2%98%E4%BA%BA%E5%8F%8D%E6%80%9D/"/>
+    <published>2026-10-13T20:18:54.000Z</published>
+    <summary type="text">目前，TSCTF-J2026上圆周率所出的所有题目均已上线每咕一题，欢迎品尝！
+
+点击此处访问PDF版
+
+一年一度的TSCTF-J就快要结束了，当初还在赛场上解题的我没想到转眼间就成为了出史人，看着大家比赛了。这次比赛，颇有收获，颇有感触……
+
+-----------------...</summary>
+    <title>[TSCTF-J2026]圆周率の出题人反思</title>
+    <updated>2026-12-09T04:51:23.987Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="WP" scheme="https://piyuanzhoulv.github.io/tags/WP/"/>
+    <category term="TSCTF-J" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J/"/>
+    <category term="TSCTF-J2026" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J2026/"/>
+    <id>https://piyuanzhoulv.github.io/2026/10/14/TSCTF-J2026-MazeGarden-%E5%87%BA%E9%A2%98%E4%BA%BAWP/</id>
+    <link href="https://piyuanzhoulv.github.io/2026/10/14/TSCTF-J2026-MazeGarden-%E5%87%BA%E9%A2%98%E4%BA%BAWP/"/>
+    <published>2026-10-13T20:17:21.000Z</published>
+    <summary type="text">点击此处访问PDF版
+
+选手视角
+
+处理花指令
+
+拿到可执行文件，先放到IDA里，发现程序加入了花指令干扰反编译，还有控制流平坦化，下面先处理花指令
+
+简单手动patch几处后，发现花指令实在太多了，这里就需要我们写一个脚本去patch花指令，下面是花指令的几种类型：
+
+ * 直...</summary>
+    <title>[TSCTF-J2026]MazeGarden - 出题人WP</title>
+    <updated>2026-12-09T04:51:31.640Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="WP" scheme="https://piyuanzhoulv.github.io/tags/WP/"/>
+    <category term="TSCTF-J" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J/"/>
+    <category term="TSCTF-J2026" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J2026/"/>
+    <id>https://piyuanzhoulv.github.io/2026/10/14/TSCTF-J2026-%E3%83%95%E3%83%A9%E3%82%B0%E3%81%AE%E6%81%8B-%E5%87%BA%E9%A2%98%E4%BA%BAWP/</id>
+    <link href="https://piyuanzhoulv.github.io/2026/10/14/TSCTF-J2026-%E3%83%95%E3%83%A9%E3%82%B0%E3%81%AE%E6%81%8B-%E5%87%BA%E9%A2%98%E4%BA%BAWP/"/>
+    <published>2026-10-13T19:25:34.000Z</published>
+    <summary type="text">点击此处访问PDF版
+
+选手视角
+
+旮旯给木基本素养部分
+
+首先题目并没有附件和环境，而是给了一串神秘文字，分析文字，发现仅由四个字组成，由此想到是兽音加密，搜索“兽音译者”即可找到解密程序
+
+兽音译者需要一个四个字符的字符表，只要稍微进行过网上冲浪就马上能知道大概率是“鸡你太美...</summary>
+    <title>[TSCTF-J2026]フラグの恋 - 出题人WP</title>
+    <updated>2026-12-09T04:51:45.413Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="WP" scheme="https://piyuanzhoulv.github.io/tags/WP/"/>
+    <category term="TSCTF-J" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J/"/>
+    <category term="TSCTF-J2026" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J2026/"/>
+    <id>https://piyuanzhoulv.github.io/2026/10/14/TSCTF-J2026-%E6%96%87%E5%AD%97%E7%9A%84%E7%A7%98%E5%AF%86-%E5%87%BA%E9%A2%98%E4%BA%BAWP/</id>
+    <link href="https://piyuanzhoulv.github.io/2026/10/14/TSCTF-J2026-%E6%96%87%E5%AD%97%E7%9A%84%E7%A7%98%E5%AF%86-%E5%87%BA%E9%A2%98%E4%BA%BAWP/"/>
+    <published>2026-10-13T19:25:13.000Z</published>
+    <summary type="text">点击此处访问PDF版
+
+选手视角
+
+1.PNG
+
+这个是常见（？）人造文字的考察，如果你玩过今年三月的腾讯新游《洛克王国：世界》，那就应该不难认出这是其中的人造文字。接下来只要搜索“洛克王国 人造文字”就可以找到对照表了~
+
+什么，你说你没玩过……那就只能参照2.png的解法了，...</summary>
+    <title>[TSCTF-J2026]文字的秘密 - 出题人WP</title>
+    <updated>2026-12-09T04:51:19.519Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="WP" scheme="https://piyuanzhoulv.github.io/tags/WP/"/>
+    <category term="TSCTF-J" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J/"/>
+    <category term="TSCTF-J2026" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J2026/"/>
+    <id>https://piyuanzhoulv.github.io/2026/10/14/TSCTF-J2026-MiscEverythingUp-%E5%87%BA%E9%A2%98%E4%BA%BAWP/</id>
+    <link href="https://piyuanzhoulv.github.io/2026/10/14/TSCTF-J2026-MiscEverythingUp-%E5%87%BA%E9%A2%98%E4%BA%BAWP/"/>
+    <published>2026-10-13T19:25:03.000Z</published>
+    <summary type="text">点击此处访问PDF版
+
+选手视角
+
+先启动环境，看一看，发现似乎就是一个正常的博客，没什么有价值的
+
+MISC（+一小点WEB）部分-Ⅰ
+
+那就先看一下流量包，说不定会有线索
+
+由于是服务器，筛选到http，然后翻一翻，一眼盯帧发现一个奇怪URL
+
+/@dm1n/Pa9e/7ha...</summary>
+    <title>[TSCTF-J2026]MiscEverythingUp - 出题人WP</title>
+    <updated>2026-12-09T04:51:40.666Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="WP" scheme="https://piyuanzhoulv.github.io/tags/WP/"/>
+    <category term="TSCTF-J" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J/"/>
+    <category term="TSCTF-J2026" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J2026/"/>
+    <id>https://piyuanzhoulv.github.io/2026/10/14/TSCTF-J2026-MisC-%E5%87%BA%E9%A2%98%E4%BA%BAWP/</id>
+    <link href="https://piyuanzhoulv.github.io/2026/10/14/TSCTF-J2026-MisC-%E5%87%BA%E9%A2%98%E4%BA%BAWP/"/>
+    <published>2026-10-13T19:24:36.000Z</published>
+    <summary type="text">点击此处访问PDF版
+
+选手视角
+
+拿到存档后，先用顺手的启动器下载26.3的我的世界，然后将存档拷贝到存档文件夹，接下来启动游戏，打开存档，根据告示牌提示，拉下拉杆，环游一周
+
+接下分析整个地图上的红石电路
+
+简单观察，可以把电路分为大致5个区域和中间的这个比较混乱的区域，下面...</summary>
+    <title>[TSCTF-J2026]!?MisC?! - 出题人WP</title>
+    <updated>2026-12-09T04:51:36.967Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="水" scheme="https://piyuanzhoulv.github.io/tags/%E6%B0%B4/"/>
+    <id>https://piyuanzhoulv.github.io/2026/06/19/%E9%97%B2%E6%9D%A5%E6%B2%A1%E4%BA%8B%E6%B0%B4%E4%B8%80%E8%B4%B4/</id>
+    <link href="https://piyuanzhoulv.github.io/2026/06/19/%E9%97%B2%E6%9D%A5%E6%B2%A1%E4%BA%8B%E6%B0%B4%E4%B8%80%E8%B4%B4/"/>
+    <published>2026-06-19T03:14:09.000Z</published>
+    <summary type="text">如题，好久没写博客了，来水一贴。
+
+每咕一题怎么就咕咕咕了
+
+因为最近的灵感都打算留到新生赛用，反正都是我没有在CTF中遇到的，看看能不能不落俗套😋
+
+最近怎么没倒腾博客了
+
+其实是倒腾了的，但是没有拿得出手的成果
+
+目前正在进行的两个项目：
+
+ * 将BouncingMaze...</summary>
+    <title>闲来没事水一贴</title>
+    <updated>2026-12-09T04:37:54.984Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="小站修补琐记" scheme="https://piyuanzhoulv.github.io/tags/%E5%B0%8F%E7%AB%99%E4%BF%AE%E8%A1%A5%E7%90%90%E8%AE%B0/"/>
+    <id>https://piyuanzhoulv.github.io/2026/02/28/%E5%B0%8F%E7%AB%99%E4%BF%AE%E8%A1%A5%E7%90%90%E8%AE%B02/</id>
+    <link href="https://piyuanzhoulv.github.io/2026/02/28/%E5%B0%8F%E7%AB%99%E4%BF%AE%E8%A1%A5%E7%90%90%E8%AE%B02/"/>
+    <published>2026-02-28T11:32:52.000Z</published>
+    <summary type="text">
+      <![CDATA[上一个修补琐记太古早了，再新建一个占个坑
+
+2026/2/28: 真の缓存 & 一些小修小补
+
+终于有时间倒腾一下小站了，把友链抽奖机的图片改成真·缓存，并且上传了近几次比赛写了的WP
+
+原来的缓存是D老师写的，原理是预先访问一次，然后浏览器进行“缓存”
+
+后来想起来为什么不用b...]]>
+    </summary>
+    <title>小站修补琐记2</title>
+    <updated>2026-12-09T04:53:38.864Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="WP" scheme="https://piyuanzhoulv.github.io/tags/WP/"/>
+    <id>https://piyuanzhoulv.github.io/2026/02/28/furryCTF-WP/</id>
+    <link href="https://piyuanzhoulv.github.io/2026/02/28/furryCTF-WP/"/>
+    <published>2026-02-28T10:53:13.000Z</published>
+    <summary type="text">furryCTF的WP
+
+可惜了，差一点就能拿到吧唧了
+
+furryCTF 2025 Writeup by KFCTF_1s_so_ha2d.pdf</summary>
+    <title>furryCTF WP</title>
+    <updated>2026-12-09T04:51:03.196Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="WP" scheme="https://piyuanzhoulv.github.io/tags/WP/"/>
+    <id>https://piyuanzhoulv.github.io/2026/02/28/UniCTF-WP/</id>
+    <link href="https://piyuanzhoulv.github.io/2026/02/28/UniCTF-WP/"/>
+    <published>2026-02-28T10:52:56.000Z</published>
+    <summary type="text">上传一下UniCTF的WP~
+
+除去Crypto，大部分是我做的
+
+UniCTF WP.pdf</summary>
+    <title>UniCTF WP</title>
+    <updated>2026-12-09T04:34:59.997Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="WP" scheme="https://piyuanzhoulv.github.io/tags/WP/"/>
+    <id>https://piyuanzhoulv.github.io/2026/01/03/GeekChallenge-WP/</id>
+    <link href="https://piyuanzhoulv.github.io/2026/01/03/GeekChallenge-WP/"/>
+    <published>2026-01-02T19:00:56.000Z</published>
+    <summary type="text">上传一下GeekChallenge的WP
+
+老小登太可恶了，没有拿到奖QwQ
+
+不过只有我的部分，也就是说大部分Crypto都没有欧（
+
+BUP7-Pi-圆周率WP.pdf</summary>
+    <title>GeekChallenge WP</title>
+    <updated>2026-12-09T04:37:16.562Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="WP" scheme="https://piyuanzhoulv.github.io/tags/WP/"/>
+    <id>https://piyuanzhoulv.github.io/2025/11/05/NewStar2025-WP-PDF/</id>
+    <link href="https://piyuanzhoulv.github.io/2025/11/05/NewStar2025-WP-PDF/"/>
+    <published>2025-11-05T11:25:41.000Z</published>
+    <summary type="text">上传一下NewStar2025的WP
+
+因为从第三周开始咕咕咕了，后面两周几乎没有做几道题，Week5干脆没做了
+
+还有，里面有我手机号，我懒得删了，不要骚扰我（或许可以出成OSINT？）
+
+Week 1
+
+Week 2
+
+Week 3
+
+Week 4</summary>
+    <title>NewStar2025 WP(PDF)</title>
+    <updated>2026-12-09T04:37:12.363Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="小站修补琐记" scheme="https://piyuanzhoulv.github.io/tags/%E5%B0%8F%E7%AB%99%E4%BF%AE%E8%A1%A5%E7%90%90%E8%AE%B0/"/>
+    <id>https://piyuanzhoulv.github.io/2025/11/04/%E5%B0%8F%E7%AB%99%E4%BF%AE%E8%A1%A5%E7%90%90%E8%AE%B0/</id>
+    <link href="https://piyuanzhoulv.github.io/2025/11/04/%E5%B0%8F%E7%AB%99%E4%BF%AE%E8%A1%A5%E7%90%90%E8%AE%B0/"/>
+    <published>2025-11-04T11:35:35.000Z</published>
+    <summary type="text">因为自己非常追求细节，同时也想分享一下开发过程中的琐事与技巧，特此设立“小站修补琐记”板块，持续更新！
+
+2025.10 + 2025.11
+
+明暗切换
+
+Cactus模板内置了几种颜色主题，但是只能通过配置文件切换，不能动态切换。
+
+动态切换明暗的核心是通过对html元素（或者...</summary>
+    <title>小站修补琐记</title>
+    <updated>2026-12-09T04:50:54.248Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="WP" scheme="https://piyuanzhoulv.github.io/tags/WP/"/>
+    <id>https://piyuanzhoulv.github.io/2025/11/04/0xGame2025-WP-PDF/</id>
+    <link href="https://piyuanzhoulv.github.io/2025/11/04/0xGame2025-WP-PDF/"/>
+    <published>2025-11-04T07:12:15.000Z</published>
+    <summary type="text">0xGame2025顺利结束！最后拿了个总榜第4，去掉两个没交WP的，最后是第2~
+
+下面给出PDF版的WP，如果有机会的话，再整理到博客上
+
+Week1.pdf
+
+Week2.pdf
+
+Week3.pdf
+
+Week4.pdf</summary>
+    <title>0xGame2025 WP(PDF)</title>
+    <updated>2026-12-09T04:38:45.682Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="WP" scheme="https://piyuanzhoulv.github.io/tags/WP/"/>
+    <category term="TSCTF-J2025" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J2025/"/>
+    <category term="TSCTF-J" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J/"/>
+    <id>https://piyuanzhoulv.github.io/2025/11/04/TSCTF-J2025-%E5%A4%8D%E7%9B%98/</id>
+    <link href="https://piyuanzhoulv.github.io/2025/11/04/TSCTF-J2025-%E5%A4%8D%E7%9B%98/"/>
+    <published>2025-11-04T04:33:21.000Z</published>
+    <summary type="text">今天下午不想写作业，就来复盘一下TSCTF-J2025吧~
+
+MISC
+
+MEOW
+
+Word文档的本质是一个ZIP压缩包，所以可以在里面藏东西，把扩展名改为.zip后解压，可以在[Content_Types].xml文件里看到一行注释
+
+提示了base64的字母表，所以不需要一...</summary>
+    <title>TSCTF-J2025 复盘</title>
+    <updated>2026-12-09T04:51:08.558Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="WP" scheme="https://piyuanzhoulv.github.io/tags/WP/"/>
+    <category term="TSCTF-J2025" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J2025/"/>
+    <id>https://piyuanzhoulv.github.io/2025/10/30/TSCTF-J2025-WP/</id>
+    <link href="https://piyuanzhoulv.github.io/2025/10/30/TSCTF-J2025-WP/"/>
+    <published>2025-10-30T14:52:26.000Z</published>
+    <summary type="text">由于是用Word写的啦，还要转成markdown才能传上来，下面给出PDF版本的WP链接
+
+TSCTF-J2025 WP
+
+下面的内容与上面一致，但由于转换时的疏忽，可能会：多反斜杠/少反斜杠/多出莫名其妙的星号/多出莫名其妙的换行，请谅解！
+
+最近会抽空对TSCTF-J2025...</summary>
+    <title>TSCTF-J2025 WP</title>
+    <updated>2026-12-09T04:51:15.257Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>圆周率</name>
+    </author>
+    <category term="小站修补琐记" scheme="https://piyuanzhoulv.github.io/tags/%E5%B0%8F%E7%AB%99%E4%BF%AE%E8%A1%A5%E7%90%90%E8%AE%B0/"/>
+    <id>https://piyuanzhoulv.github.io/2025/10/30/%E6%88%91%E5%9C%A8Cactus%E7%9A%84%E5%9F%BA%E7%A1%80%E4%B8%8A%E9%AD%94%E6%94%B9%E4%BA%86%E4%BB%80%E4%B9%88/</id>
+    <link href="https://piyuanzhoulv.github.io/2025/10/30/%E6%88%91%E5%9C%A8Cactus%E7%9A%84%E5%9F%BA%E7%A1%80%E4%B8%8A%E9%AD%94%E6%94%B9%E4%BA%86%E4%BB%80%E4%B9%88/"/>
+    <published>2025-10-30T09:20:03.000Z</published>
+    <summary type="text">第一次搭博客，发现cactus这个主题简洁美观，但是有几点不是很满意，小小魔改一下
+
+1 亮/暗双主题适配
+
+为了同时加入亮/暗主题，我往css文件夹里面拉了一坨大的，先写死明暗两种配色，然后给所有颜色相关的字段都加上了.night/.light，接下来修改head.ejs和la...</summary>
+    <title>我在Cactus的基础上魔改了什么</title>
+    <updated>2026-12-09T04:38:03.426Z</updated>
+  </entry>
+</feed>
