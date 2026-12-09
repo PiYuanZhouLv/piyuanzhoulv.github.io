@@ -394,6 +394,7 @@ Word文档的本质是一个ZIP压缩包，所以可以在里面藏东西，把�
     </author>
     <category term="WP" scheme="https://piyuanzhoulv.github.io/tags/WP/"/>
     <category term="TSCTF-J2025" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J2025/"/>
+    <category term="TSCTF-J" scheme="https://piyuanzhoulv.github.io/tags/TSCTF-J/"/>
     <id>https://piyuanzhoulv.github.io/2025/10/30/TSCTF-J2025-WP/</id>
     <link href="https://piyuanzhoulv.github.io/2025/10/30/TSCTF-J2025-WP/"/>
     <published>2025-10-30T14:52:26.000Z</published>
@@ -405,7 +406,7 @@ TSCTF-J2025 WP
 
 最近会抽空对TSCTF-J2025...</summary>
     <title>TSCTF-J2025 WP</title>
-    <updated>2026-12-09T04:51:15.257Z</updated>
+    <updated>2026-12-09T05:18:53.627Z</updated>
   </entry>
   <entry>
     <author>
